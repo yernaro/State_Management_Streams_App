@@ -1,0 +1,62 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Generated plugin files
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE files
+.idea/
+.vscode/
+
+# IntelliJ / Android Studio
+*.iml
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Android / Gradle
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/App.framework
+
+# macOS Flutter
+macos/Pods/
+
+# Linux Flutter
+linux/flutter/ephemeral/
+
+# Windows Flutter
+windows/flutter/ephemeral/
+
+# Web generated
+web/.dart_tool/
+
+# Coverage
+coverage/
+
+# Firebase / Secrets (if added later)
+google-services.json
+GoogleService-Info.plist
+.env
